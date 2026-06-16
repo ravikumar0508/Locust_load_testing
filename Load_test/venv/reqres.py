@@ -21,9 +21,9 @@ class MyReqres(HttpUser):
 
     @task
     
-def get_user2(self):
-    res =self.client.get("/api/collections/products/records"),
-    headers =self.headers
+    def get_user2(self):
+        res =self.client.get("/api/collections/products/records"),
+        headers =self.headers
     
 
 
